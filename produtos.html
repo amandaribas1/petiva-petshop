@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Petiva | Produtos</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header class="cabecalho">
+
+    <div class="logo">
+        <span class="logo-p">P</span>
+        <span>etiva</span>
+    </div>
+
+    <nav>
+
+        <a href="index.html">Início</a>
+
+        <div class="menu-produtos">
+
+            <a href="produtos.html" class="menu-link">Produtos ▾</a>
+
+            <div class="mega-menu">
+
+                <div>
+                    <h3>Cães</h3>
+                    <a href="produtos.html">Ração</a>
+                    <a href="produtos.html">Petiscos</a>
+                    <a href="produtos.html">Brinquedos</a>
+                    <a href="produtos.html">Higiene</a>
+                    <a href="produtos.html">Acessórios</a>
+                </div>
+
+                <div>
+                    <h3>Gatos</h3>
+                    <a href="produtos.html">Ração</a>
+                    <a href="produtos.html">Areia</a>
+                    <a href="produtos.html">Brinquedos</a>
+                    <a href="produtos.html">Higiene</a>
+                    <a href="produtos.html">Acessórios</a>
+                </div>
+
+                <div>
+                    <h3>Outros pets</h3>
+                    <a href="produtos.html">Aves</a>
+                    <a href="produtos.html">Peixes</a>
+                    <a href="produtos.html">Roedores</a>
+                    <a href="produtos.html">Répteis</a>
+                </div>
+
+                <div class="menu-destaque">
+                    <span>OFERTAS</span>
+                    <h3>Produtos selecionados</h3>
+                    <p>Encontre produtos em destaque para o seu pet.</p>
+                    <a href="produtos.html">Ver produtos →</a>
+                </div>
+
+            </div>
+
+        </div>
+
+        <a href="servicos.html">Serviços</a>
+        <a href="blog.html">Blog</a>
+        <a href="sobre.html">Sobre nós</a>
+        <a href="contato.html">Contato</a>
+
+    </nav>
+
+    <div class="acoes">
+        <button class="botao-carrinho"></button>
+    </div>
+
+</header>
+
+<main>
+
+<section class="pagina-topo">
+
+    <span class="tag">LOJA PETIVA</span>
+
+    <h1>
+        Produtos para
+        <span>todos os pets.</span>
+    </h1>
+
+    <p>
+        Encontre alimentação, brinquedos, higiene e acessórios
+        para deixar seu melhor amigo ainda mais feliz.
+    </p>
+
+</section>
+
+
+<section class="secao-pagina">
+
+    <div class="topo-catalogo">
+
+        <div>
+            <span class="tag">ENCONTRE O QUE PROCURA</span>
+            <h2>Todos os produtos</h2>
+        </div>
+
+        <select id="ordenar">
+            <option value="padrao">Mais relevantes</option>
+            <option value="menor">Menor preço</option>
+            <option value="maior">Maior preço</option>
+        </select>
+
+    </div>
+
+
+    <div class="area-catalogo">
+
+        <aside class="filtros">
+
+            <h3>Filtrar produtos</h3>
+
+            <div class="filtro">
+                <h4>Pet</h4>
+                <label><input type="checkbox" name="pet" value="cachorro"> Cachorro</label>
+                <label><input type="checkbox" name="pet" value="gato"> Gato</label>
+                <label><input type="checkbox" name="pet" value="outros"> Outros pets</label>
+            </div>
+
+            <div class="filtro">
+                <h4>Categoria</h4>
+                <label><input type="checkbox" name="categoria" value="alimentacao"> Alimentação</label>
+                <label><input type="checkbox" name="categoria" value="brinquedos"> Brinquedos</label>
+                <label><input type="checkbox" name="categoria" value="higiene"> Higiene</label>
+                <label><input type="checkbox" name="categoria" value="acessorios"> Acessórios</label>
+            </div>
+
+        </aside>
+
+
+        <div>
+
+            <div class="barra-pesquisa">
+                <input id="pesquisa" type="text" placeholder="Pesquisar produto...">
+                <button></button>
+            </div>
+
+            <p class="resultado">
+                <span id="totalProdutos">8</span> produtos encontrados
+            </p>
+
+            <div id="listaProdutos" class="grid-produtos">
+
+                <div class="produto" data-pet="cachorro" data-categoria="alimentacao" data-preco="129.90">
+                    <div class="produto-imagem"><img src="img/raçao.jpg" alt="ração premium"></div>
+                    <span>Alimentação</span>
+                    <h3>Ração Premium</h3>
+                    <strong>R$ 129,90</strong>
+                    <button class="adicionar">Adicionar ao carrinho</button>
+                </div>
+
+                <div class="produto" data-pet="cachorro" data-categoria="brinquedos" data-preco="39.90">
+                    <div class="produto-imagem"><img src="img/mordedor.jpg" alt="mordedor Resistente"> </div>
+                    <span>Brinquedos</span>
+                    <h3>Mordedor Resistente</h3>
+                    <strong>R$ 39,90</strong>
+                    <button class="adicionar">Adicionar ao carrinho</button>
+                </div>
+
+                <div class="produto" data-pet="cachorro" data-categoria="higiene" data-preco="29.90">
+                    <div class="produto-imagem"><img src="img/shampoo-cachorro.jpg" alt="Shampoo para cachorro"></div>
+                    <span>Higiene</span>
+                    <h3>Shampoo Azul</h3>
+                    <strong>R$ 29,90</strong>
+                    <button class="adicionar">Adicionar ao carrinho</button>
+                </div>
+
+                <div class="produto" data-pet="cachorro" data-categoria="acessorios" data-preco="149.90">
+                    <div class="produto-imagem"><img src="img/caminha.jpg" alt="caminha Confort"></div>
+                    <span>Acessórios</span>
+                    <h3>Caminha Confort</h3>
+                    <strong>R$ 149,90</strong>
+                    <button class="adicionar">Adicionar ao carrinho</button>
+                </div>
+
+                <div class="produto" data-pet="gato" data-categoria="alimentacao" data-preco="99.90">
+                    <div class="produto-imagem"><img src="img/racao-gato.jpg" alt="ração para gatos"></div>
+                    <span>Alimentação</span>
+                    <h3>Ração para Gatos</h3>
+                    <strong>R$ 99,90</strong>
+                    <button class="adicionar">Adicionar ao carrinho</button>
+                </div>
+
+                <div class="produto" data-pet="gato" data-categoria="higiene" data-preco="44.90">
+                    <div class="produto-imagem"><img src="img/areia.jpg" alt="areia para gatos"></div>
+                    <span>Higiene</span>
+                    <h3>Areia Higiênica</h3>
+                    <strong>R$ 44,90</strong>
+                    <button class="adicionar">Adicionar ao carrinho</button>
+                </div>
+
+                <div class="produto" data-pet="gato" data-categoria="brinquedos" data-preco="34.90">
+                    <div class="produto-imagem"><img src="img/varinha.jpg" alt="varinha Interativa"></div>
+                    <span>Brinquedos</span>
+                    <h3>Varinha Interativa</h3>
+                    <strong>R$ 34,90</strong>
+                    <button class="adicionar">Adicionar ao carrinho</button>
+                </div>
+
+                <div class="produto" data-pet="outros" data-categoria="acessorios" data-preco="59.90">
+                    <div class="produto-imagem"><img src="img/comedouro-pet.jpg" alt="Comedouro pet"></div>
+                    <span>Acessórios</span>
+                    <h3>Comedouro Pet</h3>
+                    <strong>R$ 59,90</strong>
+                    <button class="adicionar">Adicionar ao carrinho</button>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+</main>
+
+<footer>
+
+    <div class="footer-texto">
+
+        <div class="logo">
+            <span class="logo-p">P</span>
+            <span>etiva</span>
+        </div>
+
+        <p>
+            Cuidado que faz parte da vida.
+        </p>
+
+    </div>
+
+    <div class="footer-links">
+
+        <div>
+            <h3>Petiva</h3>
+            <a href="sobre.html">Sobre nós</a>
+            <a href="servicos.html">Serviços</a>
+            <a href="produtos.html">Produtos</a>
+        </div>
+
+        <div>
+            <h3>Ajuda</h3>
+            <a href="contato.html">Contato</a>
+            <a href="#">Perguntas frequentes</a>
+            <a href="#">Privacidade</a>
+        </div>
+
+    </div>
+
+</footer>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>

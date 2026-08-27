@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Petiva | Serviços</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header class="cabecalho">
+
+    <div class="logo">
+        <span class="logo-p">P</span>
+        <span>etiva</span>
+    </div>
+
+    <nav>
+
+        <a href="index.html">Início</a>
+
+        <div class="menu-produtos">
+
+            <a href="produtos.html" class="menu-link">Produtos ▾</a>
+
+            <div class="mega-menu">
+
+                <div>
+                    <h3>Cães</h3>
+                    <a href="produtos.html">Ração</a>
+                    <a href="produtos.html">Petiscos</a>
+                    <a href="produtos.html">Brinquedos</a>
+                    <a href="produtos.html">Higiene</a>
+                    <a href="produtos.html">Acessórios</a>
+                </div>
+
+                <div>
+                    <h3>Gatos</h3>
+                    <a href="produtos.html">Ração</a>
+                    <a href="produtos.html">Areia</a>
+                    <a href="produtos.html">Brinquedos</a>
+                    <a href="produtos.html">Higiene</a>
+                    <a href="produtos.html">Acessórios</a>
+                </div>
+
+                <div>
+                    <h3>Outros pets</h3>
+                    <a href="produtos.html">Aves</a>
+                    <a href="produtos.html">Peixes</a>
+                    <a href="produtos.html">Roedores</a>
+                    <a href="produtos.html">Répteis</a>
+                </div>
+
+                <div class="menu-destaque">
+                    <span>OFERTAS</span>
+                    <h3>Produtos selecionados</h3>
+                    <p>Encontre produtos em destaque para o seu pet.</p>
+                    <a href="produtos.html">Ver produtos →</a>
+                </div>
+
+            </div>
+
+        </div>
+
+        <a href="servicos.html">Serviços</a>
+        <a href="sobre.html">Sobre nós</a>
+        <a href="contato.html">Contato</a>
+
+    </nav>
+
+    <div class="acoes">
+        <button class="botao-entrar">Entrar</button>
+        <button class="botao-carrinho" id="botaoCarrinho">
+            🛒
+            <span class="carrinho-contador" id="carrinhoContador">0</span>
+        </button>
+    </div>
+
+</header>
+
+<div class="carrinho-overlay" id="carrinhoOverlay"></div>
+
+<aside class="carrinho-painel" id="carrinhoPainel">
+
+    <div class="carrinho-topo">
+        <h3>Seu carrinho</h3>
+        <button class="carrinho-fechar" id="fecharCarrinho">✕</button>
+    </div>
+
+    <div class="carrinho-corpo" id="carrinhoCorpo">
+
+        <div class="carrinho-vazio" id="carrinhoVazio">
+            <span>🛒</span>
+            <p>Seu carrinho está vazio.</p>
+            <a href="produtos.html" class="botao-secundario">Ver produtos</a>
+        </div>
+
+        <div class="carrinho-itens" id="carrinhoItens"></div>
+
+    </div>
+
+    <div class="carrinho-resumo" id="carrinhoResumo">
+        <div class="carrinho-linha-total">
+            <span>Total</span>
+            <strong id="carrinhoTotal">R$ 0,00</strong>
+        </div>
+        <button class="botao-principal carrinho-finalizar" id="finalizarCompra">Finalizar compra</button>
+    </div>
+
+</aside>
+
+<main>
+
+<section class="pagina-topo">
+
+    <span class="tag">CUIDADOS PETIVA</span>
+
+    <h1>
+        Serviços pensados para
+        <span>o bem-estar.</span>
+    </h1>
+
+    <p>
+        Na Petiva, seu pet encontra cuidados pensados para
+        diferentes momentos da rotina.
+    </p>
+
+</section>
+
+
+<section class="secao-pagina">
+
+    <div class="servicos-lista">
+
+        <div class="servico-card">
+            <div class="icone">✂</div>
+            <h3>Banho e Tosa</h3>
+            <p>Higiene e cuidados estéticos para manter seu pet confortável.</p>
+            <ul>
+                <li>Banho completo</li>
+                <li>Tosa higiênica</li>
+                <li>Secagem</li>
+            </ul>
+            <a href="contato.html">Agendar serviço →</a>
+        </div>
+
+        <div class="servico-card">
+            <div class="icone">🧴</div>
+            <h3>Higiene</h3>
+            <p>Cuidados essenciais para a rotina do seu animal.</p>
+            <ul>
+                <li>Higienização</li>
+                <li>Cuidados com pelos</li>
+                <li>Produtos específicos</li>
+            </ul>
+            <a href="contato.html">Agendar serviço →</a>
+        </div>
+
+        <div class="servico-card">
+            <div class="icone">❤</div>
+            <h3>Cuidados</h3>
+            <p>Serviços voltados ao conforto e ao acompanhamento do pet.</p>
+            <ul>
+                <li>Avaliação</li>
+                <li>Orientações</li>
+                <li>Cuidados especiais</li>
+            </ul>
+            <a href="contato.html">Saber mais →</a>
+        </div>
+
+        <div class="servico-card">
+            <div class="icone">🐾</div>
+            <h3>Adestramento</h3>
+            <p>Treinos para melhorar a convivência e a rotina.</p>
+            <ul>
+                <li>Comandos básicos</li>
+                <li>Socialização</li>
+                <li>Orientação</li>
+            </ul>
+            <a href="contato.html">Saber mais →</a>
+        </div>
+
+        <div class="servico-card">
+            <div class="icone">🏠</div>
+            <h3>Hotelzinho</h3>
+            <p>Um espaço confortável para momentos em que você precisa se ausentar.</p>
+            <ul>
+                <li>Ambiente seguro</li>
+                <li>Acompanhamento</li>
+                <li>Rotina de cuidados</li>
+            </ul>
+            <a href="contato.html">Consultar →</a>
+        </div>
+
+        <div class="servico-card">
+            <div class="icone">🎾</div>
+            <h3>Recreação</h3>
+            <p>Atividades para estimular, divertir e ocupar seu pet.</p>
+            <ul>
+                <li>Brincadeiras</li>
+                <li>Atividades guiadas</li>
+                <li>Socialização</li>
+            </ul>
+            <a href="contato.html">Consultar →</a>
+        </div>
+
+    </div>
+
+
+    <div class="faixa-agendamento">
+
+        <div>
+            <h2>Quer agendar um serviço?</h2>
+            <p>Entre em contato com a Petiva e escolha o melhor horário.</p>
+        </div>
+
+        <a href="contato.html" class="botao-principal">Agendar agora</a>
+
+    </div>
+
+</section>
+
+</main>
+
+<footer>
+
+    <div class="footer-texto">
+
+        <div class="logo">
+            <span class="logo-p">P</span>
+            <span>etiva</span>
+        </div>
+
+        <p>
+            Cuidado que faz parte da vida.
+        </p>
+
+    </div>
+
+    <div class="footer-links">
+
+        <div>
+            <h3>Petiva</h3>
+            <a href="sobre.html">Sobre nós</a>
+            <a href="servicos.html">Serviços</a>
+            <a href="produtos.html">Produtos</a>
+        </div>
+
+        <div>
+            <h3>Ajuda</h3>
+            <a href="contato.html">Contato</a>
+            <a href="#">Perguntas frequentes</a>
+            <a href="#">Privacidade</a>
+        </div>
+
+    </div>
+
+</footer>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>

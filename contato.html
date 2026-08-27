@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Petiva | Contato</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header class="cabecalho">
+
+    <div class="logo">
+        <span class="logo-p">P</span>
+        <span>etiva</span>
+    </div>
+
+    <nav>
+
+        <a href="index.html">Início</a>
+
+        <div class="menu-produtos">
+
+            <a href="produtos.html" class="menu-link">Produtos ▾</a>
+
+            <div class="mega-menu">
+
+                <div>
+                    <h3>Cães</h3>
+                    <a href="produtos.html">Ração</a>
+                    <a href="produtos.html">Petiscos</a>
+                    <a href="produtos.html">Brinquedos</a>
+                    <a href="produtos.html">Higiene</a>
+                    <a href="produtos.html">Acessórios</a>
+                </div>
+
+                <div>
+                    <h3>Gatos</h3>
+                    <a href="produtos.html">Ração</a>
+                    <a href="produtos.html">Areia</a>
+                    <a href="produtos.html">Brinquedos</a>
+                    <a href="produtos.html">Higiene</a>
+                    <a href="produtos.html">Acessórios</a>
+                </div>
+
+                <div>
+                    <h3>Outros pets</h3>
+                    <a href="produtos.html">Aves</a>
+                    <a href="produtos.html">Peixes</a>
+                    <a href="produtos.html">Roedores</a>
+                    <a href="produtos.html">Répteis</a>
+                </div>
+
+                <div class="menu-destaque">
+                    <span>OFERTAS</span>
+                    <h3>Produtos selecionados</h3>
+                    <p>Encontre produtos em destaque para o seu pet.</p>
+                    <a href="produtos.html">Ver produtos →</a>
+                </div>
+
+            </div>
+
+        </div>
+
+        <a href="servicos.html">Serviços</a>
+        <a href="blog.html">Blog</a>
+        <a href="sobre.html">Sobre nós</a>
+        <a href="contato.html">Contato</a>
+
+    </nav>
+
+    <div class="acoes">
+        <button class="botao-entrar">Entrar</button>
+        <button class="botao-carrinho" id="botaoCarrinho">
+            🛒
+            <span class="carrinho-contador" id="carrinhoContador">0</span>
+        </button>
+    </div>
+
+</header>
+
+<div class="carrinho-overlay" id="carrinhoOverlay"></div>
+
+<aside class="carrinho-painel" id="carrinhoPainel">
+
+    <div class="carrinho-topo">
+        <h3>Seu carrinho</h3>
+        <button class="carrinho-fechar" id="fecharCarrinho">✕</button>
+    </div>
+
+    <div class="carrinho-corpo" id="carrinhoCorpo">
+
+        <div class="carrinho-vazio" id="carrinhoVazio">
+            <span>🛒</span>
+            <p>Seu carrinho está vazio.</p>
+            <a href="produtos.html" class="botao-secundario">Ver produtos</a>
+        </div>
+
+        <div class="carrinho-itens" id="carrinhoItens"></div>
+
+    </div>
+
+    <div class="carrinho-resumo" id="carrinhoResumo">
+        <div class="carrinho-linha-total">
+            <span>Total</span>
+            <strong id="carrinhoTotal">R$ 0,00</strong>
+        </div>
+        <button class="botao-principal carrinho-finalizar" id="finalizarCompra">Finalizar compra</button>
+    </div>
+
+</aside>
+
+<main>
+
+<section class="pagina-topo">
+
+    <span class="tag">FALE COM A PETIVA</span>
+
+    <h1>
+        Vamos cuidar do seu
+        <span>melhor amigo.</span>
+    </h1>
+
+    <p>
+        Tire suas dúvidas, agende um serviço ou fale com
+        nossa equipe.
+    </p>
+
+</section>
+
+
+<section class="secao-pagina">
+
+    <div class="contato-grid">
+
+        <div class="contato-card">
+
+            <h2>Entre em contato</h2>
+
+            <p>
+                Nossa equipe está pronta para ajudar.
+                Preencha o formulário ou utilize um dos contatos abaixo.
+            </p>
+
+            <div class="contato-info">
+
+                <div>
+                    <strong>Telefone</strong>
+                    <span>(41) 99999-9999</span>
+                </div>
+
+                <div>
+                    <strong>E-mail</strong>
+                    <span>contato@petiva.com</span>
+                </div>
+
+                <div>
+                    <strong>Atendimento</strong>
+                    <span>Segunda a sábado, das 08h às 18h</span>
+                </div>
+
+                <div>
+                    <strong>Endereço</strong>
+                    <span>Rua Petiva, 100 — Curitiba, PR</span>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <form id="formulario" class="formulario">
+
+            <div class="linha">
+
+                <div class="campo">
+                    <label>Nome</label>
+                    <input type="text" required>
+                </div>
+
+                <div class="campo">
+                    <label>E-mail</label>
+                    <input type="email" required>
+                </div>
+
+            </div>
+
+
+            <div class="linha">
+
+                <div class="campo">
+                    <label>Telefone</label>
+                    <input type="text">
+                </div>
+
+                <div class="campo">
+                    <label>Assunto</label>
+                    <select>
+                        <option>Informação sobre produtos</option>
+                        <option>Agendamento de serviço</option>
+                        <option>Dúvida</option>
+                        <option>Outro</option>
+                    </select>
+                </div>
+
+            </div>
+
+
+            <div class="campo">
+
+                <label>Mensagem</label>
+
+                <textarea required></textarea>
+
+            </div>
+
+
+            <button type="submit" class="botao-enviar">
+                Enviar mensagem
+            </button>
+
+        </form>
+
+    </div>
+
+
+    <div class="onde-encontrar">
+
+        <div class="onde-encontrar-topo">
+            <span class="tag">VISITE A PETIVA</span>
+            <h2>Onde nos encontrar</h2>
+            <p>
+                Venha conhecer nossa loja, buscar seu pedido ou levar seu
+                pet para um dia de cuidados. Estamos de portas abertas
+                para te receber.
+            </p>
+        </div>
+
+        <div class="mapa-grid">
+
+            <div class="mapa-info">
+
+                <div>
+                    <strong>Endereço</strong>
+                    <span>Rua Petiva, 100 — Curitiba, PR</span>
+                </div>
+
+                <div>
+                    <strong>Horário de funcionamento</strong>
+                    <span>Segunda a sábado, das 08h às 18h</span>
+                </div>
+
+                <div>
+                    <strong>Telefone</strong>
+                    <span>(41) 99999-9999</span>
+                </div>
+
+                <div>
+                    <strong>Estacionamento</strong>
+                    <span>Vagas gratuitas na frente da loja</span>
+                </div>
+
+            </div>
+
+            <div class="mapa-caixa">
+                <iframe
+                    src="https://www.google.com/maps?q=Rua+Petiva,100,Curitiba,PR&output=embed"
+                    loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"
+                    title="Localização da Petiva">
+                </iframe>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+</main>
+
+<footer>
+
+    <div class="footer-texto">
+
+        <div class="logo">
+            <span class="logo-p">P</span>
+            <span>etiva</span>
+        </div>
+
+        <p>
+            Cuidado que faz parte da vida.
+        </p>
+
+    </div>
+
+    <div class="footer-links">
+
+        <div>
+            <h3>Petiva</h3>
+            <a href="sobre.html">Sobre nós</a>
+            <a href="servicos.html">Serviços</a>
+            <a href="produtos.html">Produtos</a>
+            <a href="blog.html">Blog</a>
+        </div>
+
+        <div>
+            <h3>Ajuda</h3>
+            <a href="contato.html">Contato</a>
+            <a href="#">Perguntas frequentes</a>
+            <a href="#">Privacidade</a>
+        </div>
+
+    </div>
+
+</footer>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>

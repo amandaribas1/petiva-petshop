@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Petiva | Início</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header class="cabecalho">
+
+    <div class="logo">
+        <span class="logo-p">P</span>
+        <span>etiva</span>
+    </div>
+
+    <nav>
+
+        <a href="index.html">Início</a>
+
+        <div class="menu-produtos">
+
+            <a href="produtos.html" class="menu-link">Produtos ▾</a>
+
+            <div class="mega-menu">
+
+                <div>
+                    <h3>Cães</h3>
+                    <a href="produtos.html">Ração</a>
+                    <a href="produtos.html">Petiscos</a>
+                    <a href="produtos.html">Brinquedos</a>
+                    <a href="produtos.html">Higiene</a>
+                    <a href="produtos.html">Acessórios</a>
+                </div>
+
+                <div>
+                    <h3>Gatos</h3>
+                    <a href="produtos.html">Ração</a>
+                    <a href="produtos.html">Areia</a>
+                    <a href="produtos.html">Brinquedos</a>
+                    <a href="produtos.html">Higiene</a>
+                    <a href="produtos.html">Acessórios</a>
+                </div>
+
+                <div>
+                    <h3>Outros pets</h3>
+                    <a href="produtos.html">Aves</a>
+                    <a href="produtos.html">Peixes</a>
+                    <a href="produtos.html">Roedores</a>
+                    <a href="produtos.html">Répteis</a>
+                </div>
+
+                <div class="menu-destaque">
+                    <span>OFERTAS</span>
+                    <h3>Produtos selecionados</h3>
+                    <p>Encontre produtos em destaque para o seu pet.</p>
+                    <a href="produtos.html">Ver produtos →</a>
+                </div>
+
+            </div>
+
+        </div>
+
+        <a href="servicos.html">Serviços</a> 
+        <a href="blog.html">Blog</a>
+        <a href="sobre.html">Sobre nós</a>
+        <a href="contato.html">Contato</a>
+        
+
+    </nav>
+
+    <div class="acoes">
+        <button class="botao-entrar">Entrar</button>
+        <button class="botao-carrinho" id="botaoCarrinho">
+            🛒
+            <span class="carrinho-contador" id="carrinhoContador">0</span>
+        </button>
+    </div>
+
+</header>
+
+<div class="carrinho-overlay" id="carrinhoOverlay"></div>
+
+<aside class="carrinho-painel" id="carrinhoPainel">
+
+    <div class="carrinho-topo">
+        <h3>Seu carrinho</h3>
+        <button class="carrinho-fechar" id="fecharCarrinho">✕</button>
+    </div>
+
+    <div class="carrinho-corpo" id="carrinhoCorpo">
+
+        <div class="carrinho-vazio" id="carrinhoVazio">
+            <span>🛒</span>
+            <p>Seu carrinho está vazio.</p>
+            <a href="produtos.html" class="botao-secundario">Ver produtos</a>
+        </div>
+
+        <div class="carrinho-itens" id="carrinhoItens"></div>
+
+    </div>
+
+    <div class="carrinho-resumo" id="carrinhoResumo">
+        <div class="carrinho-linha-total">
+            <span>Total</span>
+            <strong id="carrinhoTotal">R$ 0,00</strong>
+        </div>
+        <button class="botao-principal carrinho-finalizar" id="finalizarCompra">Finalizar compra</button>
+    </div>
+
+</aside>
+
+<main>
+
+<section class="banner">
+
+    <div class="banner-texto">
+
+        <span class="tag">BEM-ESTAR • CUIDADO • CARINHO</span>
+
+        <h1>
+            Tudo para o seu
+            <span>melhor amigo.</span>
+        </h1>
+
+        <p>
+            Produtos, serviços e muito carinho para deixar
+            seu pet feliz, saudável e bem cuidado.
+        </p>
+
+        <div class="botoes">
+            <a href="servicos.html" class="botao-principal">Agendar serviço</a>
+            <a href="produtos.html" class="botao-secundario">Ver produtos</a>
+        </div>
+
+    </div>
+
+    <div class="banner-imagem">
+
+        <div class="area-imagem">
+            <img src="img/img-cachorro-gato.png" alt="Cachorro e gato juntos">
+        </div>
+
+        <div class="bolha bolha-1"></div>
+        <div class="bolha bolha-2"></div>
+
+    </div>
+
+</section>
+
+
+<section class="servicos-home">
+
+    <div class="titulo-secao">
+
+        <span>O QUE OFERECEMOS</span>
+
+        <h2>Cuidados para todas as fases</h2>
+
+        <p>
+            Serviços pensados para manter seu pet saudável,
+            feliz e bem cuidado.
+        </p>
+
+    </div>
+
+    <div class="cards">
+
+        <div class="card">
+            <div class="icone">✂</div>
+            <h3>Banho e Tosa</h3>
+            <p>Higiene completa com muito cuidado e atenção.</p>
+            <a href="servicos.html">Agendar →</a>
+        </div>
+
+        <div class="card">
+            <div class="icone">🧴</div>
+            <h3>Higiene</h3>
+            <p>Cuidados e produtos para a rotina do seu pet.</p>
+            <a href="servicos.html">Ver serviço →</a>
+        </div>
+
+        <div class="card">
+            <div class="icone">❤</div>
+            <h3>Cuidados</h3>
+            <p>Produtos e serviços focados no bem-estar animal.</p>
+            <a href="servicos.html">Saber mais →</a>
+        </div>
+
+        <div class="card">
+            <div class="icone">🐾</div>
+            <h3>Adestramento</h3>
+            <p>Mais equilíbrio, aprendizado e qualidade de vida.</p>
+            <a href="servicos.html">Saber mais →</a>
+        </div>
+
+    </div>
+
+</section>
+
+
+<section class="produtos-home">
+
+    <div class="titulo-linha">
+
+        <div class="titulo-secao">
+            <span>PARA O SEU PET</span>
+            <h2>Produtos em destaque</h2>
+        </div>
+
+        <a href="produtos.html">Ver todos →</a>
+
+    </div>
+
+    <div class="produtos-cards">
+
+        <div class="produto" data-id="racao-premium">
+            <div class="produto-imagem"><img src="img/raçao.jpg" alt="Ração Premium"></div>
+            <span>Alimentação</span>
+            <h3>Ração Premium</h3>
+            <strong>R$ 129,90</strong>
+            <button class="adicionar">Adicionar ao carrinho</button>
+        </div>
+
+        <div class="produto" data-id="mordedor-resistente">
+            <div class="produto-imagem"><img src="img/mordedor.jpg" alt="Mordedor Resistente"></div>
+            <span>Brinquedos</span>
+            <h3>Mordedor Resistente</h3>
+            <strong>R$ 39,90</strong>
+            <button class="adicionar">Adicionar ao carrinho</button>
+        </div>
+
+        <div class="produto" data-id="shampoo-neutro">
+            <div class="produto-imagem"><img src="img/shampoo-cachorro.jpg" alt="Shampoo Azul"></div>
+            <span>Higiene</span>
+            <h3>Shampoo Neutro</h3>
+            <strong>R$ 29,90</strong>
+            <button class="adicionar">Adicionar ao carrinho</button>
+        </div>
+
+        <div class="produto" data-id="caminha-confort">
+            <div class="produto-imagem"><img src="img/caminha.jpg" alt="Caminha Confort"></div>
+            <span>Acessórios</span>
+            <h3>Caminha Confort</h3>
+            <strong>R$ 149,90</strong>
+            <button class="adicionar">Adicionar ao carrinho</button>
+        </div>
+
+    </div>
+
+</section>
+
+</main>
+
+<footer>
+
+    <div class="footer-texto">
+
+        <div class="logo">
+            <span class="logo-p">P</span>
+            <span>etiva</span>
+        </div>
+
+        <p>
+            Cuidado que faz parte da vida.
+        </p>
+
+    </div>
+
+    <div class="footer-links">
+
+        <div>
+            <h3>Petiva</h3>
+            <a href="sobre.html">Sobre nós</a>
+            <a href="servicos.html">Serviços</a>
+            <a href="produtos.html">Produtos</a>
+        </div>
+
+        <div>
+            <h3>Ajuda</h3>
+            <a href="contato.html">Contato</a>
+            <a href="#">Perguntas frequentes</a>
+            <a href="#">Privacidade</a>
+        </div>
+
+    </div>
+
+</footer>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>

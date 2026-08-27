@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Petiva | Blog</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header class="cabecalho">
+
+    <div class="logo">
+        <span class="logo-p">P</span>
+        <span>etiva</span>
+    </div>
+
+    <nav>
+
+        <a href="index.html">Início</a>
+
+        <div class="menu-produtos">
+
+            <a href="produtos.html" class="menu-link">Produtos ▾</a>
+
+            <div class="mega-menu">
+
+                <div>
+                    <h3>Cães</h3>
+                    <a href="produtos.html">Ração</a>
+                    <a href="produtos.html">Petiscos</a>
+                    <a href="produtos.html">Brinquedos</a>
+                    <a href="produtos.html">Higiene</a>
+                    <a href="produtos.html">Acessórios</a>
+                </div>
+
+                <div>
+                    <h3>Gatos</h3>
+                    <a href="produtos.html">Ração</a>
+                    <a href="produtos.html">Areia</a>
+                    <a href="produtos.html">Brinquedos</a>
+                    <a href="produtos.html">Higiene</a>
+                    <a href="produtos.html">Acessórios</a>
+                </div>
+
+                <div>
+                    <h3>Outros pets</h3>
+                    <a href="produtos.html">Aves</a>
+                    <a href="produtos.html">Peixes</a>
+                    <a href="produtos.html">Roedores</a>
+                    <a href="produtos.html">Répteis</a>
+                </div>
+
+                <div class="menu-destaque">
+                    <span>OFERTAS</span>
+                    <h3>Produtos selecionados</h3>
+                    <p>Encontre produtos em destaque para o seu pet.</p>
+                    <a href="produtos.html">Ver produtos →</a>
+                </div>
+
+            </div>
+
+        </div>
+
+        <a href="servicos.html">Serviços</a>
+        <a href="blog.html" class="ativo">Blog</a>
+        <a href="sobre.html">Sobre nós</a>
+        <a href="contato.html">Contato</a>
+
+    </nav>
+
+    <div class="acoes">
+        <button class="botao-entrar">Entrar</button>
+        <button class="botao-carrinho" id="botaoCarrinho">
+            🛒
+            <span class="carrinho-contador" id="carrinhoContador">0</span>
+        </button>
+    </div>
+
+</header>
+
+<div class="carrinho-overlay" id="carrinhoOverlay"></div>
+
+<aside class="carrinho-painel" id="carrinhoPainel">
+
+    <div class="carrinho-topo">
+        <h3>Seu carrinho</h3>
+        <button class="carrinho-fechar" id="fecharCarrinho">✕</button>
+    </div>
+
+    <div class="carrinho-corpo" id="carrinhoCorpo">
+
+        <div class="carrinho-vazio" id="carrinhoVazio">
+            <span>🛒</span>
+            <p>Seu carrinho está vazio.</p>
+            <a href="produtos.html" class="botao-secundario">Ver produtos</a>
+        </div>
+
+        <div class="carrinho-itens" id="carrinhoItens"></div>
+
+    </div>
+
+    <div class="carrinho-resumo" id="carrinhoResumo">
+        <div class="carrinho-linha-total">
+            <span>Total</span>
+            <strong id="carrinhoTotal">R$ 0,00</strong>
+        </div>
+        <button class="botao-principal carrinho-finalizar" id="finalizarCompra">Finalizar compra</button>
+    </div>
+
+</aside>
+
+<main>
+
+<section class="pagina-topo">
+
+    <span class="tag">BLOG PETIVA</span>
+
+    <h1>
+        Curiosidades e dicas para
+        <span>cuidar melhor do seu pet.</span>
+    </h1>
+
+    <p>
+        Fatos curiosos, cuidados do dia a dia e orientações para você
+        entender ainda mais o seu companheiro de quatro patas (ou penas,
+        ou nadadeiras).
+    </p>
+
+</section>
+
+
+<section class="secao-pagina">
+
+    <div class="blog-destaque">
+
+        <div class="blog-destaque-imagem">
+            <img src="img/cachorro-parque.jpg" alt="Cachorro feliz no parque">
+        </div>
+
+        <div class="blog-destaque-texto">
+            <span class="categoria categoria-caes">CÃES</span>
+            <h2>Por que os cachorros cheiram tudo pelo caminho?</h2>
+            <p>
+                O faro canino é até 100 mil vezes mais sensível que o
+                humano. Para um cachorro, cheirar um poste ou uma árvore
+                é como ler o jornal do bairro: ele descobre quem passou
+                por ali, se é macho ou fêmea e até como o animal estava
+                se sentindo.
+            </p>
+            <a href="#" class="botao-principal">Ler artigo completo →</a>
+        </div>
+
+    </div>
+
+
+    <div class="blog-topo-lista">
+        <h2>Mais curiosidades</h2>
+    </div>
+
+    <div class="blog-grid">
+
+        <article class="post-card">
+            <div class="post-imagem">
+                <img src="img/gato-coberta.jpg" alt="Gato amassando um cobertor macio">
+            </div>
+            <div class="post-conteudo">
+                <span class="categoria categoria-gatos">GATOS</span>
+                <h3>Por que os gatos "amassam" cobertores e travesseiros?</h3>
+                <p>
+                    Esse comportamento vem ainda da fase de filhote, quando
+                    o gato amassava a barriga da mãe para estimular a
+                    produção de leite. Na vida adulta, o gesto costuma
+                    aparecer como sinal de conforto e bem-estar.
+                </p>
+                <a href="#">Ler mais →</a>
+            </div>
+        </article>
+
+        <article class="post-card">
+            <div class="post-imagem">
+                <img src="img/cachorro-idoso.jpg" alt="Cachorro idoso deitado no sofá">
+            </div>
+            <div class="post-conteudo">
+                <span class="categoria categoria-dicas">DICAS</span>
+                <h3>Quantos anos o meu pet tem em "anos humanos"?</h3>
+                <p>
+                    A conta de multiplicar por 7 é um mito. O cálculo real
+                    depende do porte e da espécie: cães pequenos envelhecem
+                    mais devagar que os de porte grande, por exemplo.
+                </p>
+                <a href="#">Ler mais →</a>
+            </div>
+        </article>
+
+        <article class="post-card">
+            <div class="post-imagem">
+                <img src="img/cachorro-marrom.jpg" alt="cachorro marrom">
+            </div>
+            <div class="post-conteudo">
+                <span class="categoria categoria-saude">SAÚDE</span>
+                <h3>5 alimentos do dia a dia que são tóxicos para pets</h3>
+                <p>
+                    Uva, chocolate, cebola, alho e abacate parecem
+                    inofensivos, mas podem causar sérios problemas de
+                    saúde em cães e gatos, mesmo em pequenas quantidades.
+                </p>
+                <a href="#">Ler mais →</a>
+            </div>
+        </article>
+
+        <article class="post-card">
+            <div class="post-imagem">
+                <img src="img/gato-dono.jpg" alt="Gatinho encostando a cabeça em uma pessoa">
+            </div>
+            <div class="post-conteudo">
+                <span class="categoria categoria-curiosidades">CURIOSIDADES</span>
+                <h3>O que significa quando o pet "dá topetada" em você?</h3>
+                <p>
+                    A topetada é uma forma de marcação de território através
+                    de glândulas de cheiro presentes na cabeça do animal —
+                    e também um jeito carinhoso de dizer "você é da família".
+                </p>
+                <a href="#">Ler mais →</a>
+            </div>
+        </article>
+
+        <article class="post-card">
+            <div class="post-imagem">
+                <img src="img/filhote.jpg" alt="Filhote de cachorro explorando a casa nova">
+            </div>
+            <div class="post-conteudo">
+                <span class="categoria categoria-dicas">DICAS</span>
+                <h3>Guia rápido: os primeiros dias de um pet novo em casa</h3>
+                <p>
+                    Um espaço só dele, rotina de alimentação definida e
+                    muita paciência nos primeiros dias ajudam o novo membro
+                    da família a se sentir seguro no novo ambiente.
+                </p>
+                <a href="#">Ler mais →</a>
+            </div>
+        </article>
+
+        <article class="post-card">
+            <div class="post-imagem">
+                <img src="img/peixe.jpg" alt="Peixes ornamentais em aquário">
+            </div>
+            <div class="post-conteudo">
+                <span class="categoria categoria-curiosidades">CURIOSIDADES</span>
+                <h3>Peixes também reconhecem seus donos, viu?</h3>
+                <p>
+                    Estudos mostram que alguns peixes ornamentais conseguem
+                    diferenciar rostos humanos e associam a presença do
+                    tutor ao horário da alimentação.
+                </p>
+                <a href="#">Ler mais →</a>
+            </div>
+        </article>
+
+    </div>
+
+</section>
+
+</main>
+
+<footer>
+
+    <div class="footer-texto">
+
+        <div class="logo">
+            <span class="logo-p">P</span>
+            <span>etiva</span>
+        </div>
+
+        <p>
+            Cuidado que faz parte da vida.
+        </p>
+
+    </div>
+
+    <div class="footer-links">
+
+        <div>
+            <h3>Petiva</h3>
+            <a href="sobre.html">Sobre nós</a>
+            <a href="servicos.html">Serviços</a>
+            <a href="produtos.html">Produtos</a>
+            <a href="blog.html">Blog</a>
+        </div>
+
+        <div>
+            <h3>Ajuda</h3>
+            <a href="contato.html">Contato</a>
+            <a href="#">Perguntas frequentes</a>
+            <a href="#">Privacidade</a>
+        </div>
+
+    </div>
+
+</footer>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>

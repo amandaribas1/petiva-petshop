@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Petiva | Sobre nós</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header class="cabecalho">
+
+    <div class="logo">
+        <span class="logo-p">P</span>
+        <span>etiva</span>
+    </div>
+
+    <nav>
+
+        <a href="index.html">Início</a>
+
+        <div class="menu-produtos">
+
+            <a href="produtos.html" class="menu-link">Produtos ▾</a>
+
+            <div class="mega-menu">
+
+                <div>
+                    <h3>Cães</h3>
+                    <a href="produtos.html">Ração</a>
+                    <a href="produtos.html">Petiscos</a>
+                    <a href="produtos.html">Brinquedos</a>
+                    <a href="produtos.html">Higiene</a>
+                    <a href="produtos.html">Acessórios</a>
+                </div>
+
+                <div>
+                    <h3>Gatos</h3>
+                    <a href="produtos.html">Ração</a>
+                    <a href="produtos.html">Areia</a>
+                    <a href="produtos.html">Brinquedos</a>
+                    <a href="produtos.html">Higiene</a>
+                    <a href="produtos.html">Acessórios</a>
+                </div>
+
+                <div>
+                    <h3>Outros pets</h3>
+                    <a href="produtos.html">Aves</a>
+                    <a href="produtos.html">Peixes</a>
+                    <a href="produtos.html">Roedores</a>
+                    <a href="produtos.html">Répteis</a>
+                </div>
+
+                <div class="menu-destaque">
+                    <span>OFERTAS</span>
+                    <h3>Produtos selecionados</h3>
+                    <p>Encontre produtos em destaque para o seu pet.</p>
+                    <a href="produtos.html">Ver produtos →</a>
+                </div>
+
+            </div>
+
+        </div>
+
+        <a href="servicos.html">Serviços</a>
+        <a href="sobre.html">Sobre nós</a>
+        <a href="contato.html">Contato</a>
+
+    </nav>
+
+    <div class="acoes">
+        <button class="botao-entrar">Entrar</button>
+        <button class="botao-carrinho" id="botaoCarrinho">
+            🛒
+            <span class="carrinho-contador" id="carrinhoContador">0</span>
+        </button>
+    </div>
+
+</header>
+
+<div class="carrinho-overlay" id="carrinhoOverlay"></div>
+
+<aside class="carrinho-painel" id="carrinhoPainel">
+
+    <div class="carrinho-topo">
+        <h3>Seu carrinho</h3>
+        <button class="carrinho-fechar" id="fecharCarrinho">✕</button>
+    </div>
+
+    <div class="carrinho-corpo" id="carrinhoCorpo">
+
+        <div class="carrinho-vazio" id="carrinhoVazio">
+            <span>🛒</span>
+            <p>Seu carrinho está vazio.</p>
+            <a href="produtos.html" class="botao-secundario">Ver produtos</a>
+        </div>
+
+        <div class="carrinho-itens" id="carrinhoItens"></div>
+
+    </div>
+
+    <div class="carrinho-resumo" id="carrinhoResumo">
+        <div class="carrinho-linha-total">
+            <span>Total</span>
+            <strong id="carrinhoTotal">R$ 0,00</strong>
+        </div>
+        <button class="botao-principal carrinho-finalizar" id="finalizarCompra">Finalizar compra</button>
+    </div>
+
+</aside>
+
+<main>
+
+<section class="pagina-topo">
+
+    <span class="tag">SOBRE A PETIVA</span>
+
+    <h1>
+        Mais que uma loja.
+        <span>Cuidado para toda a vida.</span>
+    </h1>
+
+    <p>
+        A Petiva nasceu com a ideia de reunir produtos e serviços
+        em um só lugar, tornando o cuidado com os animais mais simples.
+    </p>
+
+</section>
+
+
+<section class="secao-pagina">
+
+    <div class="sobre-grid">
+
+        <div class="sobre-imagem">
+            <img src="img/img-cachorro-gato.png" alt="Cuidado com pets na Petiva">
+        </div>
+
+        <div class="sobre-texto">
+
+            <span class="tag">NOSSA HISTÓRIA</span>
+
+            <h2>
+                Cuidar do seu pet também é cuidar da família.
+            </h2>
+
+            <p>
+                A Petiva busca oferecer uma experiência simples,
+                agradável e confiável para quem procura produtos
+                e serviços para animais.
+            </p>
+
+            <p>
+                Nossa proposta é unir variedade, cuidado e atendimento
+                em uma marca que entende que cada pet faz parte da família.
+            </p>
+
+            <div class="lista-diferenciais">
+
+                <div>
+                    <strong>✓</strong>
+                    <span>Produtos selecionados</span>
+                </div>
+
+                <div>
+                    <strong>✓</strong>
+                    <span>Atendimento próximo</span>
+                </div>
+
+                <div>
+                    <strong>✓</strong>
+                    <span>Serviços especializados</span>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <div class="missao-grid">
+
+        <div class="missao">
+            <h3>Missão</h3>
+            <p>
+                Facilitar o cuidado com os animais oferecendo produtos
+                e serviços de qualidade.
+            </p>
+        </div>
+
+        <div class="missao">
+            <h3>Visão</h3>
+            <p>
+                Ser uma marca reconhecida pela confiança, cuidado
+                e experiência oferecida aos tutores.
+            </p>
+        </div>
+
+        <div class="missao">
+            <h3>Valores</h3>
+            <p>
+                Respeito, carinho, qualidade, responsabilidade
+                e bem-estar animal.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+</main>
+
+<footer>
+
+    <div class="footer-texto">
+
+        <div class="logo">
+            <span class="logo-p">P</span>
+            <span>etiva</span>
+        </div>
+
+        <p>
+            Cuidado que faz parte da vida.
+        </p>
+
+    </div>
+
+    <div class="footer-links">
+
+        <div>
+            <h3>Petiva</h3>
+            <a href="sobre.html">Sobre nós</a>
+            <a href="servicos.html">Serviços</a>
+            <a href="produtos.html">Produtos</a>
+        </div>
+
+        <div>
+            <h3>Ajuda</h3>
+            <a href="contato.html">Contato</a>
+            <a href="#">Perguntas frequentes</a>
+            <a href="#">Privacidade</a>
+        </div>
+
+    </div>
+
+</footer>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
